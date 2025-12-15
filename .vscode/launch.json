@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Technical Indicators Consumer",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "consumers.technical_indicators_consumer",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": false
+    },
+    {
+      "name": "Python: Simulated Producer",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "producers.simulated_market_producer",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": false
+    }
+  ]
+}

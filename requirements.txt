@@ -1,0 +1,31 @@
+# requirements.txt
+# Kafka
+kafka-python==2.0.2
+confluent-kafka==2.2.0
+
+# Data Processing
+pandas==2.0.3
+numpy==1.24.3
+yfinance==0.2.28
+alpha-vantage==2.3.1
+ta-lib==0.4.28  # For technical analysis
+
+# Dashboard
+streamlit==1.28.0
+plotly==5.17.0
+dash==2.14.2
+
+# Database
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.0
+requests==2.31.0
+pytest==7.4.3
+alpha_vantage
+
+# Alerting
+twilio==8.9.0  # For SMS alerts
+
